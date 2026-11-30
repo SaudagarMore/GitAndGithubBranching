@@ -14,3 +14,19 @@ p{
     color: white;
     font-size: 22px;
 }
+
+#heading3{
+    text-align: center;
+    background-color: darkblue;
+    color: white;
+    font-size: 25px;
+    text-decoration: double;
+    border-color: aqua;
+    border-style: dashed;
+}
+
+#para1{
+text-align: center;
+font-size: 18px;
+font-family: sans-serif;
+}
